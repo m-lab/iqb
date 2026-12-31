@@ -20543,6 +20543,102 @@
     "cache/v1/20261001T000000Z/20261101T000000Z/uploads_by_country_subdivision1_asn/stats.json": {
       "sha256": "2ebaf84cb9a10d691883f043778a8d86e19ad95628a36f1bacd95ed34b2ea508",
       "url": "https://storage.googleapis.com/mlab-sandbox-iqb-us-central1/cache/v1/20261001T000000Z/20261101T000000Z/uploads_by_country_subdivision1_asn/stats.json"
+    },
+    "cache/v1/20261101T000000Z/20261201T000000Z/downloads_by_country/data.parquet": {
+      "sha256": "4f2798d03875dddea60f3470de8821fa2c836e89b5dc26b3bbf79769048c5305",
+      "url": "https://storage.googleapis.com/mlab-sandbox-iqb-us-central1/cache/v1/20261101T000000Z/20261201T000000Z/downloads_by_country/data.parquet"
+    },
+    "cache/v1/20261101T000000Z/20261201T000000Z/downloads_by_country/stats.json": {
+      "sha256": "cd6731bc9ff9e1f02853232b26f6d51f8fcceb2ea907637238e464f1eae3ffac",
+      "url": "https://storage.googleapis.com/mlab-sandbox-iqb-us-central1/cache/v1/20261101T000000Z/20261201T000000Z/downloads_by_country/stats.json"
+    },
+    "cache/v1/20261101T000000Z/20261201T000000Z/downloads_by_country_asn/data.parquet": {
+      "sha256": "0fa8b526fc396a8b2e022de28e25f0d4ce700faedd96f38f67f6692a624a66ae",
+      "url": "https://storage.googleapis.com/mlab-sandbox-iqb-us-central1/cache/v1/20261101T000000Z/20261201T000000Z/downloads_by_country_asn/data.parquet"
+    },
+    "cache/v1/20261101T000000Z/20261201T000000Z/downloads_by_country_asn/stats.json": {
+      "sha256": "879e25297ba53226dc5aeca2155a68ea89e03c96f935e2bfbb7bde5cbb21d2e0",
+      "url": "https://storage.googleapis.com/mlab-sandbox-iqb-us-central1/cache/v1/20261101T000000Z/20261201T000000Z/downloads_by_country_asn/stats.json"
+    },
+    "cache/v1/20261101T000000Z/20261201T000000Z/downloads_by_country_city/data.parquet": {
+      "sha256": "92c0afdc58f63769d6739968392d86c70d23d1840361ad4dce45dfacb478b003",
+      "url": "https://storage.googleapis.com/mlab-sandbox-iqb-us-central1/cache/v1/20261101T000000Z/20261201T000000Z/downloads_by_country_city/data.parquet"
+    },
+    "cache/v1/20261101T000000Z/20261201T000000Z/downloads_by_country_city/stats.json": {
+      "sha256": "c31558d1fd3113f563ff4433dda46d67fd4c992a3ae55f7d72c6d805b5d64de5",
+      "url": "https://storage.googleapis.com/mlab-sandbox-iqb-us-central1/cache/v1/20261101T000000Z/20261201T000000Z/downloads_by_country_city/stats.json"
+    },
+    "cache/v1/20261101T000000Z/20261201T000000Z/downloads_by_country_city_asn/data.parquet": {
+      "sha256": "82e954fce4329230082e12e41cc4d9121c12a11ded23cbe0cfe82f2354cbce5e",
+      "url": "https://storage.googleapis.com/mlab-sandbox-iqb-us-central1/cache/v1/20261101T000000Z/20261201T000000Z/downloads_by_country_city_asn/data.parquet"
+    },
+    "cache/v1/20261101T000000Z/20261201T000000Z/downloads_by_country_city_asn/stats.json": {
+      "sha256": "c7f9841d50eec93f937dd004dec980ec6f3cff9138a25c7fb4f6dffd230868d0",
+      "url": "https://storage.googleapis.com/mlab-sandbox-iqb-us-central1/cache/v1/20261101T000000Z/20261201T000000Z/downloads_by_country_city_asn/stats.json"
+    },
+    "cache/v1/20261101T000000Z/20261201T000000Z/downloads_by_country_subdivision1/data.parquet": {
+      "sha256": "795789321b10bb5e4ee312d2fbe4180266942e70d4f9f855bca9ea7bb6c79cdc",
+      "url": "https://storage.googleapis.com/mlab-sandbox-iqb-us-central1/cache/v1/20261101T000000Z/20261201T000000Z/downloads_by_country_subdivision1/data.parquet"
+    },
+    "cache/v1/20261101T000000Z/20261201T000000Z/downloads_by_country_subdivision1/stats.json": {
+      "sha256": "0373cee4a646bf581ef3de362b95a562548575ccd08d2f676606d7e23ed99489",
+      "url": "https://storage.googleapis.com/mlab-sandbox-iqb-us-central1/cache/v1/20261101T000000Z/20261201T000000Z/downloads_by_country_subdivision1/stats.json"
+    },
+    "cache/v1/20261101T000000Z/20261201T000000Z/downloads_by_country_subdivision1_asn/data.parquet": {
+      "sha256": "3b796142d6eff14a5ebb083cfef8cbbc6f83dc3d3a1c52a09108f8d21cb34dad",
+      "url": "https://storage.googleapis.com/mlab-sandbox-iqb-us-central1/cache/v1/20261101T000000Z/20261201T000000Z/downloads_by_country_subdivision1_asn/data.parquet"
+    },
+    "cache/v1/20261101T000000Z/20261201T000000Z/downloads_by_country_subdivision1_asn/stats.json": {
+      "sha256": "dc89e226ae3ee3a4583efd02eca85c6c13222ae90a5ad20d1c52221381f8e026",
+      "url": "https://storage.googleapis.com/mlab-sandbox-iqb-us-central1/cache/v1/20261101T000000Z/20261201T000000Z/downloads_by_country_subdivision1_asn/stats.json"
+    },
+    "cache/v1/20261101T000000Z/20261201T000000Z/uploads_by_country/data.parquet": {
+      "sha256": "23fcbbeb058881c0e2aa5f3196c7adadafed9294e77ed21de6cccafcfc4bf129",
+      "url": "https://storage.googleapis.com/mlab-sandbox-iqb-us-central1/cache/v1/20261101T000000Z/20261201T000000Z/uploads_by_country/data.parquet"
+    },
+    "cache/v1/20261101T000000Z/20261201T000000Z/uploads_by_country/stats.json": {
+      "sha256": "51cef2313c0cf343fee040e774eed7d7d076cad648f8f14272c4f8b75921fd9c",
+      "url": "https://storage.googleapis.com/mlab-sandbox-iqb-us-central1/cache/v1/20261101T000000Z/20261201T000000Z/uploads_by_country/stats.json"
+    },
+    "cache/v1/20261101T000000Z/20261201T000000Z/uploads_by_country_asn/data.parquet": {
+      "sha256": "870da4e64fc58745f18e3b2edb8c31b8f7f718fa3dd04f8f0cdeb370de0a8a14",
+      "url": "https://storage.googleapis.com/mlab-sandbox-iqb-us-central1/cache/v1/20261101T000000Z/20261201T000000Z/uploads_by_country_asn/data.parquet"
+    },
+    "cache/v1/20261101T000000Z/20261201T000000Z/uploads_by_country_asn/stats.json": {
+      "sha256": "8ae549f5ac9e7edfaca336b0f4bc9942b61a5c08edd384f7f7c1dbf9201689c3",
+      "url": "https://storage.googleapis.com/mlab-sandbox-iqb-us-central1/cache/v1/20261101T000000Z/20261201T000000Z/uploads_by_country_asn/stats.json"
+    },
+    "cache/v1/20261101T000000Z/20261201T000000Z/uploads_by_country_city/data.parquet": {
+      "sha256": "bbed21a4313c684bea68927eb76965cd0dcd7c1e91f8b3c460a2c1785a62617e",
+      "url": "https://storage.googleapis.com/mlab-sandbox-iqb-us-central1/cache/v1/20261101T000000Z/20261201T000000Z/uploads_by_country_city/data.parquet"
+    },
+    "cache/v1/20261101T000000Z/20261201T000000Z/uploads_by_country_city/stats.json": {
+      "sha256": "ae269e4fd88ed6589162033e67d8701fb8ee1b015f50034aedc86b81b45acc89",
+      "url": "https://storage.googleapis.com/mlab-sandbox-iqb-us-central1/cache/v1/20261101T000000Z/20261201T000000Z/uploads_by_country_city/stats.json"
+    },
+    "cache/v1/20261101T000000Z/20261201T000000Z/uploads_by_country_city_asn/data.parquet": {
+      "sha256": "19e243552cb6c2a2d6154d1e541bd6885e4ebcca7b4c18b4abcbb8f2a9cd69a4",
+      "url": "https://storage.googleapis.com/mlab-sandbox-iqb-us-central1/cache/v1/20261101T000000Z/20261201T000000Z/uploads_by_country_city_asn/data.parquet"
+    },
+    "cache/v1/20261101T000000Z/20261201T000000Z/uploads_by_country_city_asn/stats.json": {
+      "sha256": "180ee45355a36c56f2dc6adbbf151c096167fea7286e873bb2b523a38be6419e",
+      "url": "https://storage.googleapis.com/mlab-sandbox-iqb-us-central1/cache/v1/20261101T000000Z/20261201T000000Z/uploads_by_country_city_asn/stats.json"
+    },
+    "cache/v1/20261101T000000Z/20261201T000000Z/uploads_by_country_subdivision1/data.parquet": {
+      "sha256": "ce1ba57b269ad6799418f8cbd9df627cf1f429e635bb2b3b25aea227b4214cc3",
+      "url": "https://storage.googleapis.com/mlab-sandbox-iqb-us-central1/cache/v1/20261101T000000Z/20261201T000000Z/uploads_by_country_subdivision1/data.parquet"
+    },
+    "cache/v1/20261101T000000Z/20261201T000000Z/uploads_by_country_subdivision1/stats.json": {
+      "sha256": "60868788bd6010026773b329ec4cdf34ecaa6a4bf2d6c680930fc96df0012737",
+      "url": "https://storage.googleapis.com/mlab-sandbox-iqb-us-central1/cache/v1/20261101T000000Z/20261201T000000Z/uploads_by_country_subdivision1/stats.json"
+    },
+    "cache/v1/20261101T000000Z/20261201T000000Z/uploads_by_country_subdivision1_asn/data.parquet": {
+      "sha256": "027fe331637eea14c77028643ea15407e2d2a798985d2b5d2d5b4ea7583ee2b4",
+      "url": "https://storage.googleapis.com/mlab-sandbox-iqb-us-central1/cache/v1/20261101T000000Z/20261201T000000Z/uploads_by_country_subdivision1_asn/data.parquet"
+    },
+    "cache/v1/20261101T000000Z/20261201T000000Z/uploads_by_country_subdivision1_asn/stats.json": {
+      "sha256": "ef4ad10692e8486fb6708afd0a59daff4a3a58fbc52ac2bd29d88e5dc51f56d7",
+      "url": "https://storage.googleapis.com/mlab-sandbox-iqb-us-central1/cache/v1/20261101T000000Z/20261201T000000Z/uploads_by_country_subdivision1_asn/stats.json"
     }
   },
   "v": 0
